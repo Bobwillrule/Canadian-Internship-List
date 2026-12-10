@@ -4,13 +4,19 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 9, 2026, 5:12 PM UTC.
+Last updated: Dec 10, 2026, 8:30 AM UTC.
 
 ## 2027 Canadian internship listings
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361?utm_source=Simplify&ref=Simplify) | Dec 10, 2026 |
+| Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713?utm_source=Simplify&ref=Simplify) | Dec 9, 2026 |
+| Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648?utm_source=Simplify&ref=Simplify) | Dec 9, 2026 |
 | Kepler Communications | FPGA Digital Design Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply?utm_source=Simplify&ref=Simplify) | Dec 9, 2026 |
+| DFX5 | AI Engineer Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1Wx?s=y) | Dec 9, 2026 |
+| ↳ | AWS Developer Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1Wu?s=y) | Dec 9, 2026 |
+| Amazon | Robotics Software Development Engineer Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1Ws?s=y) | Dec 9, 2026 |
 | Generac | Software Engineer Co-op | Toronto, ON | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) | Dec 8, 2026 |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify) | Dec 7, 2026 |
 | Royal Bank of Canada | Data Team Co-op | Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267?utm_source=Simplify&ref=Simplify) | Dec 7, 2026 |
