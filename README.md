@@ -4,7 +4,7 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 18, 2026, 2:38 AM UTC.
+Last updated: Dec 18, 2026, 9:59 AM UTC.
 
 ## 2027 Canadian internship listings
 
@@ -18,17 +18,17 @@ Last updated: Dec 18, 2026, 2:38 AM UTC.
 | ↳ | Technical Systems Analyst Co-op - Technology &amp; Operations | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | ↳ | Technical Systems Analyst Co-op | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
-| Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | Royal Bank of Canada | Data Analyst Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | ↳ | Data Analyst Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | Mackenzie Investments | AI Program Intern | Ontario, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
-| Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
-| ↳ | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | Royal Bank of Canada | Summer Markets Data Analyst Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | Synopsys | AI Engineering Intern | Mississauga, Canada | [Apply](https://go.vansh.nyc/22B?s=y) | Dec 16, 2026 |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/23S?s=y) | Dec 16, 2026 |
+| Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD?utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
+| Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
+| ↳ | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | Royal Bank of Canada | Procurement Analyst Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1?utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | Scotiabank | Canadian Banking – Technology &amp; Analysis Co-op Intern | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | ↳ | Wealth Management Data Analytics Internship/Co-op | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
