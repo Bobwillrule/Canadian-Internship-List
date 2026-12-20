@@ -4,17 +4,20 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 20, 2026, 2:10 AM UTC.
+Last updated: Dec 20, 2026, 9:41 AM UTC.
 
 ## 2027 Canadian internship listings
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Vancouver, BC, Canada | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&ref=Simplify) | Dec 19, 2026 |
 | Mirego | Software Developer Intern | Montreal, QC, Canada; Québec City, QC, Canada | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify) | Dec 19, 2026 |
-| Eaton | Software Engineering Intern - Research &amp; Development Engineering | Burlington, ON, Canada | [Apply](https://eaton.eightfold.ai/careers/job/687240420337?utm_source=Simplify&ref=Simplify) | Dec 19, 2026 |
-| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332?utm_source=Simplify&ref=Simplify) | Dec 18, 2026 |
 | Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773?utm_source=Simplify&ref=Simplify) | Dec 18, 2026 |
+| Amazon | Junior Software Development Engineer Intern (Summer 2027) | Vancouver, BC | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) | Dec 18, 2026 |
+| Amii | Machine Learning Resident | Edmonton, AB | [Apply](https://amii.bamboohr.com/careers/260/) | Dec 18, 2026 |
+| Mirego | Software Developer Intern (Summer 2027) | Montreal, QC | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/) | Dec 18, 2026 |
+| Eaton | Software Engineering Intern (Summer 2027) | Burlington, ON | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) | Dec 18, 2026 |
+| Proofpoint | AI Engineer Intern | Toronto, ON | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) | Dec 18, 2026 |
+| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Dec 18, 2026 |
 | Capital One | Full Stack Software Engineer Intern, Team Integrated Storefront (Summer 2027) | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) | Dec 18, 2026 |
 | ↳ | Backend Software Engineer Intern, Customer Acquisitions App Experience (Summer 2027) | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | Dec 18, 2026 |
 | Eaton | Software Engineering Intern, Research and Development Engineering | Burlington, Canada | [Apply](https://go.vansh.nyc/257?s=y) | Dec 18, 2026 |
