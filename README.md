@@ -4,12 +4,16 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 21, 2026, 11:01 AM UTC.
+Last updated: Dec 21, 2026, 10:44 PM UTC.
 
 ## 2027 Canadian internship listings
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Royal Bank of Canada | Credit Modeling &amp; Methodology Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Credit Modeling Intern - Credit Modeling &amp; Methodology | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
 | Mirego | Software Developer Intern | Montreal, QC, Canada; Québec City, QC, Canada | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify) | Dec 19, 2026 |
 | Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773?utm_source=Simplify&ref=Simplify) | Dec 18, 2026 |
 | Amazon | Junior Software Development Engineer Intern (Summer 2027) | Vancouver, BC | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) | Dec 18, 2026 |
@@ -22,7 +26,6 @@ Last updated: Dec 21, 2026, 11:01 AM UTC.
 | ↳ | Backend Software Engineer Intern, Customer Acquisitions App Experience (Summer 2027) | Toronto, ON | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | Dec 18, 2026 |
 | Eaton | Software Engineering Intern, Research and Development Engineering | Burlington, Canada | [Apply](https://go.vansh.nyc/257?s=y) | Dec 18, 2026 |
 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada | [Apply](https://go.vansh.nyc/25w?s=y) | Dec 18, 2026 |
-| FanDuel | Research &amp; Insights Co-op | Toronto, ON, Canada | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320&utm_source=Simplify&ref=Simplify) | Dec 17, 2026 |
 | TechInsights | Junior Data Analyst Co-op (Winter 2027) | Ottawa, ON | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | Dec 17, 2026 |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) | Dec 17, 2026 |
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, ON | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e-embedded-systems-developer-intern) | Dec 17, 2026 |
@@ -44,8 +47,6 @@ Last updated: Dec 21, 2026, 11:01 AM UTC.
 | Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/23S?s=y) | Dec 16, 2026 |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD?utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
-| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
-| Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | Amii | Machine Learning Resident | Edmonton, AB | [Apply](https://amii.bamboohr.com/careers/258/) | Dec 15, 2026 |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) | Dec 15, 2026 |
 | CSMC | Engineering Intern | Waterloo, ON | [Apply](https://csmc.bamboohr.com/careers/66/) | Dec 15, 2026 |
@@ -63,7 +64,8 @@ Last updated: Dec 21, 2026, 11:01 AM UTC.
 | ↳ | Technology Intern - Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Developer Co-op - Software Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
-| ↳ | Reference Data Analyst Intern | Bedford, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| Royal Bank of Canada | Reference Data Analyst Intern | Bedford, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Data Specialist Intern | Toronto, ON, Canada; Halifax Regional Municipality, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Data Analyst Intern - CLAO - 8 Months | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Data Scientist Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
@@ -71,7 +73,8 @@ Last updated: Dec 21, 2026, 11:01 AM UTC.
 | ↳ | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Wealth Management Data Analyst Intern | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
-| Scotiabank | Technology &amp; Analysis Co-op Intern (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) | Dec 14, 2026 |
+| Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Technology &amp; Analysis Co-op Intern (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) | Dec 14, 2026 |
 | ↳ | Analyst Intern Co-op (Fall 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919017/?ats=successfactors) | Dec 14, 2026 |
 | ↳ | Wealth Management Data Analytics Internship/Co-op (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | Dec 14, 2026 |
 | Orennia | Analytics Intern | Calgary, AB | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) | Dec 14, 2026 |
