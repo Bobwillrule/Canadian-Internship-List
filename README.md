@@ -4,7 +4,7 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 21, 2026, 2:28 AM UTC.
+Last updated: Dec 21, 2026, 11:01 AM UTC.
 
 ## 2027 Canadian internship listings
 
@@ -71,8 +71,6 @@ Last updated: Dec 21, 2026, 2:28 AM UTC.
 | ↳ | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Wealth Management Data Analyst Intern | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | ↳ | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
-| Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
-| ↳ | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | Scotiabank | Technology &amp; Analysis Co-op Intern (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) | Dec 14, 2026 |
 | ↳ | Analyst Intern Co-op (Fall 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919017/?ats=successfactors) | Dec 14, 2026 |
 | ↳ | Wealth Management Data Analytics Internship/Co-op (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | Dec 14, 2026 |
