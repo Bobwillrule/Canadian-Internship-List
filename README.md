@@ -4,7 +4,7 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 23, 2026, 3:30 AM UTC.
+Last updated: Dec 23, 2026, 10:48 AM UTC.
 
 ## 2027 Canadian internship listings
 
@@ -322,7 +322,6 @@ Last updated: Dec 23, 2026, 3:30 AM UTC.
 | Qualcomm | Machine Learning AISW Intern | Markham, ON, Canada | [Apply](https://go.vansh.nyc/c8?s=y) | Oct 19, 2026 |
 | ↳ | QDSP Hardware Physical Design Intern | Markham, ON, Canada | [Apply](https://go.vansh.nyc/c9?s=y) | Oct 19, 2026 |
 | Lyft | 🔥 Software Engineer Intern, Test Automation | Montreal, Canada | [Apply](https://go.vansh.nyc/RT?s=y) | Oct 19, 2026 |
-| Citco | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://go.vansh.nyc/ca?s=y) | Oct 19, 2026 |
 | Qualcomm | Machine Learning Compiler &amp; Performance Engineering Intern | Markham, Canada | [Apply](https://go.vansh.nyc/Rw?s=y) | Oct 18, 2026 |
 | ↳ | Low Power AI Software Development Intern | Markham, Canada | [Apply](https://go.vansh.nyc/Rz?s=y) | Oct 18, 2026 |
 | ↳ | Design Automation &amp; Quality Assurance Engineering Intern | Ottawa, Canada | [Apply](https://go.vansh.nyc/RC?s=y) | Oct 18, 2026 |
