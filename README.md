@@ -4,17 +4,37 @@ A regularly updated GitHub list of Canadian tech internships and co-op roles for
 
 Browse Winter, Summer, and Fall 2027 opportunities in Toronto, Montreal, Vancouver, Ottawa, Waterloo, and other Canadian cities, plus remote internships open to applicants in Canada. Listings link to application pages and are sorted by posting date, newest first.
 
-Last updated: Dec 25, 2026, 3:18 AM UTC.
+Last updated: Dec 25, 2026, 10:58 AM UTC.
 
 ## 2027 Canadian internship listings
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027?utm_source=Simplify&ref=Simplify) | Dec 25, 2026 |
+| Type One Energy | Computational Physicist Intern | Vancouver, BC, Canada | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554?utm_source=Simplify&ref=Simplify) | Dec 25, 2026 |
+| Connor, Clark &amp; Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009&utm_source=Simplify&ref=Simplify) | Dec 24, 2026 |
+| Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply?utm_source=Simplify&ref=Simplify) | Dec 24, 2026 |
+| BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada; Calgary, AB, Canada; Oakville, ON, Canada; Ottawa, ON, Canada; Vancouver, BC, Canada; Halifax Regional Municipality, NS, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify) | Dec 23, 2026 |
+| Chubb | Summer Intern - Analytics | Markham, ON, Canada | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746?utm_source=Simplify&ref=Simplify) | Dec 23, 2026 |
+| Encepta | Data Architecture Co-op | Burnaby, BC, Canada | [Apply](https://encepta.bamboohr.com/careers/190/?utm_source=Simplify&ref=Simplify) | Dec 23, 2026 |
+| Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | [Apply](https://rallyassets.bamboohr.com/careers/77/?utm_source=Simplify&ref=Simplify) | Dec 23, 2026 |
+| Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168564360?utm_source=Simplify&ref=Simplify) | Dec 23, 2026 |
 | PCL Construction | Student AI Developer Intern | Edmonton, Canada | [Apply](https://go.vansh.nyc/28x?s=y) | Dec 23, 2026 |
 | Kepler Communications Inc. | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/28w?s=y) | Dec 23, 2026 |
+| Sun Life | Data Analyst Intern | Montreal, QC, Canada; Toronto, ON, Canada; Waterloo, ON, Canada | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=Simplify&ref=Simplify) | Dec 22, 2026 |
+| Royal Bank of Canada | Financial Crimes Reporting Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1?utm_source=Simplify&ref=Simplify) | Dec 22, 2026 |
+| ↳ | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931?utm_source=Simplify&ref=Simplify) | Dec 22, 2026 |
+| Rio Tinto | Data Engineer Intern | Montreal, QC, Canada; Labrador City, NL, Canada; Sept-Iles, QC, Canada | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056?utm_source=Simplify&ref=Simplify) | Dec 22, 2026 |
 | TD Synnex | AI Pioneer Intern | Mississauga, Canada | [Apply](https://go.vansh.nyc/28E?s=y) | Dec 22, 2026 |
+| Royal Bank of Canada | GenAI Engineer Co-op | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Credit Modeling &amp; Methodology Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Credit Modeling Intern - Credit Modeling &amp; Methodology | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
+| ↳ | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404?utm_source=Simplify&ref=Simplify) | Dec 21, 2026 |
 | Precision Drilling Corporation | Data Developer Intern | Calgary, Canada | [Apply](https://go.vansh.nyc/27A?s=y) | Dec 21, 2026 |
 | ↳ | Software Engineering Intern | Nisku, Canada | [Apply](https://go.vansh.nyc/27B?s=y) | Dec 21, 2026 |
+| Mirego | Software Developer Intern | Montreal, QC, Canada; Québec City, QC, Canada | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify) | Dec 19, 2026 |
+| Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773?utm_source=Simplify&ref=Simplify) | Dec 18, 2026 |
 | Amazon | Junior Software Development Engineer Intern (Summer 2027) | Vancouver, BC | [Apply](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) | Dec 18, 2026 |
 | Amii | Machine Learning Resident | Edmonton, AB | [Apply](https://amii.bamboohr.com/careers/260/) | Dec 18, 2026 |
 | Mirego | Software Developer Intern (Summer 2027) | Montreal, QC | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/) | Dec 18, 2026 |
@@ -31,6 +51,9 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | HUB | Student Programmer Analyst Intern | Edmonton, AB | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) | Dec 17, 2026 |
 | Royal Bank of Canada | AI &amp; Data Scientist Intern (Summer 2027) | Toronto, ON | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Dec 17, 2026 |
 | IGM Financial | AI Intern | Canada | [Apply](https://go.vansh.nyc/253?s=y) | Dec 17, 2026 |
+| Royal Bank of Canada | Capital Markets Intern - Quantitative Technology Services, Software Developer | Bedford, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
+| ↳ | Technical Systems Analyst Co-op - Technology &amp; Operations | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3?utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
+| Mackenzie Investments | AI Program Intern | Ontario, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Dec 16, 2026 |
 | Synopsys | AI Engineering Intern (Summer 2027) | Mississauga, ON | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) | Dec 16, 2026 |
 | Superhuman | Machine Learning Research Intern | Toronto, ON, | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/) | Dec 16, 2026 |
 | Royal Bank of Canada | Capital Markets Co-op, QTS, Software Developer (Summer 2027) | Bedford, NS | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1) | Dec 16, 2026 |
@@ -41,6 +64,10 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | ↳ | Summer Markets Data Analyst Intern | Toronto, ON | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Dec 16, 2026 |
 | Synopsys | AI Engineering Intern | Mississauga, Canada | [Apply](https://go.vansh.nyc/22B?s=y) | Dec 16, 2026 |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/23S?s=y) | Dec 16, 2026 |
+| PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD?utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
+| Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
+| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies?utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
+| Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Dec 15, 2026 |
 | Amii | Machine Learning Resident | Edmonton, AB | [Apply](https://amii.bamboohr.com/careers/258/) | Dec 15, 2026 |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) | Dec 15, 2026 |
 | CSMC | Engineering Intern | Waterloo, ON | [Apply](https://csmc.bamboohr.com/careers/66/) | Dec 15, 2026 |
@@ -51,6 +78,21 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | Royal Bank of Canada | Procurement Analyst Intern (Summer 2027) | Toronto, ON | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) | Dec 15, 2026 |
 | Scotiabank | Full Stack Developer Co-op, GBM Trade Floor Technology Consultant | Toronto, Canada | [Apply](https://go.vansh.nyc/21B?s=y) | Dec 15, 2026 |
 | Mackenzie Investments | AI Program Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/23o?s=y) | Dec 15, 2026 |
+| Royal Bank of Canada | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Technology &amp; Operations Developer Co-op - Software Developer | Montreal, QC, Canada; Toronto, ON, Canada; Calgary, AB, Canada; Vancouver, BC, Canada; Halifax Regional Municipality, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Capital Markets Co-op - QTS - Software Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Technology Intern - Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Developer Co-op - Software Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Reference Data Analyst Intern | Bedford, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Data Specialist Intern | Toronto, ON, Canada; Halifax Regional Municipality, NS, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Data Analyst Intern - CLAO - 8 Months | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Data Scientist Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Data Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Wealth Management Data Analyst Intern | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
+| ↳ | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1?utm_source=Simplify&ref=Simplify) | Dec 14, 2026 |
 | Scotiabank | Technology &amp; Analysis Co-op Intern (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) | Dec 14, 2026 |
 | ↳ | Analyst Intern Co-op (Fall 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919017/?ats=successfactors) | Dec 14, 2026 |
 | ↳ | Wealth Management Data Analytics Internship/Co-op (Summer 2027) | Toronto, ON | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | Dec 14, 2026 |
@@ -89,6 +131,7 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | ↳ | Full Stack Software Engineer Intern, Team Sprout | Toronto, Canada | [Apply](https://go.vansh.nyc/1ZY?s=y) | Dec 14, 2026 |
 | Rockwell Automation | Robotics Research Co-op, Physical AI | Waterloo, Canada | [Apply](https://go.vansh.nyc/1Zx?s=y) | Dec 13, 2026 |
 | Mastercard | Software Engineer Intern | Vancouver, Canada | [Apply](https://go.vansh.nyc/20d?s=y) | Dec 13, 2026 |
+| Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply?utm_source=Simplify&ref=Simplify) | Dec 11, 2026 |
 | Alayacare | Fullstack Developer Intern (Summer 2027) | Montreal, QC | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) | Dec 11, 2026 |
 | Huawei | Engineer Intern, ML Infrastructure | Waterloo, ON | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Dec 11, 2026 |
 | ↳ | Engineer Intern, Inference Runtime | Waterloo, ON | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | Dec 11, 2026 |
@@ -115,6 +158,7 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | Capital One | Data Scientist Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1WR?s=y) | Dec 10, 2026 |
 | ↳ | Data Analytics Engineering Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1WS?s=y) | Dec 10, 2026 |
 | Asana | Software Engineer Intern | Vancouver, Canada | [Apply](https://go.vansh.nyc/1Xk?s=y) | Dec 10, 2026 |
+| Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648?utm_source=Simplify&ref=Simplify) | Dec 9, 2026 |
 | Royal Bank of Canada | Data Analyst Intern (Summer 2027) | Toronto, ON | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) | Dec 9, 2026 |
 | Proofpoint | AI Integration Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1Xt?s=y) | Dec 9, 2026 |
 | Mackenzie Investments | Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering | Canada | [Apply](https://go.vansh.nyc/1Xq?s=y) | Dec 9, 2026 |
@@ -122,14 +166,21 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | ↳ | AWS Developer Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1Wu?s=y) | Dec 9, 2026 |
 | Amazon | Robotics Software Development Engineer Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1Ws?s=y) | Dec 9, 2026 |
 | Generac | Software Engineer Co-op | Toronto, ON | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) | Dec 8, 2026 |
+| Proofpoint | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify) | Dec 7, 2026 |
+| Royal Bank of Canada | Data Team Co-op | Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267?utm_source=Simplify&ref=Simplify) | Dec 7, 2026 |
 | Cboe | Data Analyst Co-op Intern (Winter 2027) | Toronto, ON | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Dec 7, 2026 |
 | KPMG | Cybersecurity Incident Response Intern | Montreal, Canada Quebec City, Canada | [Apply](https://go.vansh.nyc/1TZ?s=y) | Dec 7, 2026 |
 | ↳ | Cyber Security Intern | Montreal, Canada Brossard, Canada Mount Royal, Canada Saint-Laurent, Canada Terrebonne, Canada | [Apply](https://go.vansh.nyc/1TW?s=y) | Dec 7, 2026 |
 | ↳ | Cyber Security Intern, Risk Services | Montreal, Canada | [Apply](https://go.vansh.nyc/1TV?s=y) | Dec 7, 2026 |
+| Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy &amp; Business Analytics | Kawartha Lakes, ON, Canada | [Apply](https://kawartha.bamboohr.com/careers/694/?utm_source=Simplify&ref=Simplify) | Dec 5, 2026 |
 | Squarepoint Capital | Software Developer Intern | Montreal, Canada | [Apply](https://go.vansh.nyc/1Tw?s=y) | Dec 5, 2026 |
 | Black Diamond Group | Software Engineer Intern | Calgary, Canada | [Apply](https://go.vansh.nyc/1TN?s=y) | Dec 5, 2026 |
 | ↳ | Data Analyst Intern | Calgary, Canada | [Apply](https://go.vansh.nyc/1TI?s=y) | Dec 4, 2026 |
+| Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696?utm_source=Simplify&ref=Simplify) | Dec 3, 2026 |
+| Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI &amp; Analytics | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true&utm_source=Simplify&ref=Simplify) | Dec 3, 2026 |
+| Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c?utm_source=Simplify&ref=Simplify) | Dec 3, 2026 |
 | Analysis Group | Senior Data Science Intern | Montreal, QC | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false) | Dec 3, 2026 |
+| Klick | Associate Analyst Intern | Toronto, ON, Canada | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459?utm_source=Simplify&ref=Simplify) | Dec 2, 2026 |
 | Helcim | Software Intern (Summer 2027) | Calgary, AB | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) | Dec 2, 2026 |
 | NVIDIA | Software Engineer Intern, AI Inference Systems (Summer 2027) | Toronto, ON / Remote, Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Dec 2, 2026 |
 | Rivian and Volkswagen Group Technologies | Data Engineering Intern, AI &amp; Analytics | Toronto, Canada | [Apply](https://go.vansh.nyc/1PO?s=y) | Dec 2, 2026 |
@@ -137,11 +188,23 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | NVIDIA | Software Engineering Intern, AI Inference Systems | Toronto, Canada | [Apply](https://go.vansh.nyc/1Pq?s=y) | Dec 2, 2026 |
 | Eaton | Software Quality Assurance Intern | Brossard, Canada | [Apply](https://go.vansh.nyc/1Pn?s=y) | Dec 2, 2026 |
 | ↳ | Software Development Intern | Brossard, Canada | [Apply](https://go.vansh.nyc/1Po?s=y) | Dec 2, 2026 |
+| Wayve | Spatial AI Intern | Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true&utm_source=Simplify&ref=Simplify) | Dec 1, 2026 |
+| NVIDIA | Deep Learning Applied Research Intern | Toronto, ON, Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214?utm_source=Simplify&ref=Simplify) | Dec 1, 2026 |
 | OLG | Data &amp; Analytics Student Intern (Winter 2027) | Toronto, ON / Sault Ste. Marie, ON | [Apply](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739) | Dec 1, 2026 |
 | Trane Technologies | BrainBox AI Intern | Montreal, Canada | [Apply](https://go.vansh.nyc/1Ru?s=y) | Dec 1, 2026 |
 | NVIDIA | Software Engineer Intern, AI Inference Systems | Remote Canada | [Apply](https://go.vansh.nyc/1PF?s=y) | Dec 1, 2026 |
 | Klick | Associate Analyst Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/22j?s=y) | Dec 1, 2026 |
 | ↳ | Associate Data Solutions Consultant Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/1OL?s=y) | Dec 1, 2026 |
+| Bank of Montreal | Junior Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Junior Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Junior Mainframe Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Software Developer Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Data Analyst Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Cloud Business &amp; Strategy Analytics Analyst Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Data Scientist Intern Co-op | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
+| ↳ | Valuation Product Controls Analyst Co-op Intern | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874?utm_source=Simplify&ref=Simplify) | Nov 30, 2026 |
 | Qualcomm | Data Analyst Intern Co-op (Summer 2027) | Toronto, ON | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) | Nov 30, 2026 |
 | ↳ | Embedded Software Engineering Intern, Systems | Markham, Canada | [Apply](https://go.vansh.nyc/1MT?s=y) | Nov 30, 2026 |
 | NVIDIA | Deep Learning Software Engineer Intern | Toronto, Canada Remote Canada | [Apply](https://go.vansh.nyc/1Pe?s=y) | Nov 30, 2026 |
@@ -316,38 +379,23 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | Qualcomm | Firmware Development Intern, PAL | Markham, Canada | [Apply](https://go.vansh.nyc/Jq?s=y) | Sep 23, 2026 |
 | Danaher | Hardware Engineer Co-op | Concord, ON | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Concord-Ontario-Canada/Hardware-Engineering-Co-op_R1317537) | Sep 22, 2026 |
 | Analog Devices | Embedded Software Engineer Intern | Toronto, Canada Vancouver, Canada | [Apply](https://go.vansh.nyc/Jm?s=y) | Sep 22, 2026 |
-| Qualcomm | IP Applications Engineering Intern - Interim Engineering Intern - HW | Toronto, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721156615?utm_source=Simplify&ref=Simplify) | Sep 19, 2026 |
-| ↳ | Electrical and Optical Systems Intern - Silicon Validation Engineer - Interim Engineering Intern - Hardware | Ottawa, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721156176?utm_source=Simplify&ref=Simplify) | Sep 19, 2026 |
-| ↳ | MSIP Digital Design Verification Engineering Intern - HW | Toronto, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721156800?utm_source=Simplify&ref=Simplify) | Sep 19, 2026 |
-| TRC Companies | Software Engineer Intern | Calgary, AB, Canada | [Apply](https://careers.trccompanies.com/jobs/26840?icims=1&utm_source=Simplify&ref=Simplify) | Sep 18, 2026 |
-| Qualcomm | Low Power AI Software Development Intern - Interim Engineering Intern - Software | Markham, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721143440?utm_source=Simplify&ref=Simplify) | Sep 18, 2026 |
-| ↳ | Silicon Validation Intern | Toronto, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721143274?utm_source=Simplify&ref=Simplify) | Sep 18, 2026 |
-| ↳ | Design Methodology Engineer Intern - MSIP - HW | Toronto, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721140936?utm_source=Simplify&ref=Simplify) | Sep 18, 2026 |
-| ↳ | Physical Mixed Layout Engineer Intern - Canada - Interim Engineering Intern - HW | Toronto, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721142985?utm_source=Simplify&ref=Simplify) | Sep 18, 2026 |
-| ↳ | Analog Design Intern - Hardware Engineering | Toronto, ON, Canada | [Apply](https://qualcomm.eightfold.ai/careers/job/446721140914?utm_source=Simplify&ref=Simplify) | Sep 18, 2026 |
 | The Brattle Group | Energy Analyst Intern (Economics) | Toronto, ON | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) | Sep 18, 2026 |
 | FluidAI Medical | Data and AI Engineering Associate | Kitchener, ON | [Apply](https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52) | Sep 18, 2026 |
 | Amazon | 🔥 Software Development Engineer Intern | Vancouver, BC | [Apply](https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can) | Sep 18, 2026 |
 | Qualcomm | Digital Design Engineer Intern | Toronto, Canada | [Apply](https://go.vansh.nyc/Q0?s=y) | Sep 18, 2026 |
 | ↳ | MSIP Digital Design Verification Engineering Intern, HW | Toronto, Canada | [Apply](https://go.vansh.nyc/IQ?s=y) | Sep 18, 2026 |
 | Amazon | Software Development Engineer Intern | Vancouver, Canada | [Apply](https://go.vansh.nyc/IN?s=y) | Sep 18, 2026 |
-| British Columbia Investment | Software Engineer Co-op Intern - Investment Tech/Data &amp; Analytics | Victoria, BC, Canada; Vancouver, BC, Canada | [Apply](https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/Investment-Tech-Data---Analytics----Software-Engineer-Co-op-Internship--Winter-2027-or-Winter---Summer-2027-_JR101596?utm_source=Simplify&ref=Simplify) | Sep 17, 2026 |
-| ↳ | AI and Automation Engineer Co-op Intern - Winter 2027 - Summer 2027 | Victoria, BC, Canada | [Apply](https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/AI-and-Automation-Engineer-Co-op-Internship--Winter---Summer-2027-_JR101597-1?utm_source=Simplify&ref=Simplify) | Sep 17, 2026 |
 | Tower Research Capital | 🔥 Software Developer Intern | Montreal, QC | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8212179) | Sep 17, 2026 |
 | Qualcomm | Firmware/Embedded Software Engineering Internship | Toronto, ON | [Apply](https://qualcomm.eightfold.ai/careers/job/446721141411) | Sep 17, 2026 |
 | ↳ | Physical Mixed Layout Engineer Intern, Interim Engineering HW | Toronto, Canada | [Apply](https://go.vansh.nyc/IH?s=y) | Sep 17, 2026 |
 | ↳ | Firmware Engineer Intern, Embedded Software Engineering, Embedded Firmware and SDK Development | Toronto, Canada | [Apply](https://go.vansh.nyc/II?s=y) | Sep 17, 2026 |
 | NVIDIA | Quantum and Chemistry Research Intern - Quantum and AI for Chemistry | Toronto, ON, Canada | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997?utm_source=Simplify&ref=Simplify) | Sep 16, 2026 |
 | ↳ | PhD Research Intern, Quantum and AI for Chemistry - 2027 | Canada, Toronto | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997) | Sep 16, 2026 |
-| Superhuman | Software Engineer Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5f1f25ee-709d-4ae0-ada4-d1f243bde89c/application?embed=true&utm_source=Simplify&ref=Simplify) | Sep 15, 2026 |
 | Microsoft | Software Engineer Intern | Vancouver, BC | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556991773?hl=en) | Sep 15, 2026 |
 | L3Harris Technologies | Full Stack Developer Co-op | Waterdown, ON | [Apply](https://jobs.l3harris.com/job/Niagara-on-the-Lake-Full-Stack-Developer-Co-op-1-ON/1430141300/?ats=successfactors) | Sep 15, 2026 |
 | DoorDash | 🔥 Software Engineer Intern | Toronto, ON | [Apply](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | Sep 15, 2026 |
-| Bank of Montreal | Quantitative Developer Co-op Intern - Alpha Research Team - Multiple Teams | Toronto, ON, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Quantitative-Developer--Alpha-Research-Team----GAM--Summer-2027--Co-op-Internship----12-months_R260026715-2?utm_source=Simplify&ref=Simplify) | Sep 14, 2026 |
 | Google | Student Researcher, BS/MS | Montreal, QC | [Apply](https://www.google.com/about/careers/applications/jobs/results/104405499448828614) | Sep 14, 2026 |
 | ↳ | 🔥 Student Researcher, PhD | Toronto, ON / Waterloo, ON | [Apply](https://www.google.com/about/careers/applications/jobs/results/75043041429070534) | Sep 14, 2026 |
-| Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/25a883e5-3fa4-459e-9762-5f33a3512cd8?utm_source=Simplify&ref=Simplify) | Sep 12, 2026 |
-| Ciena | NPI Hardware Co-op - 8 month | Ottawa, ON, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/NPI-Hardware-Co-op--8-month---January-2027-_R031642?utm_source=Simplify&ref=Simplify) | Sep 11, 2026 |
 | Amazon | 🔥 Machine Learning Systems Software Development Engineer Intern, Annapurna Labs | Toronto, ON | [Apply](https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027) | Sep 11, 2026 |
 | Lyft | Software Engineer Intern, Machine Learning | Toronto, ON | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | Sep 11, 2026 |
 | ↳ | Software Engineer Intern, Fullstack | Toronto, ON | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) | Sep 11, 2026 |
@@ -358,16 +406,12 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | ↳ | Software Engineer Intern, Backend | Toronto, Canada | [Apply](https://go.vansh.nyc/Qp?s=y) | Sep 11, 2026 |
 | ↳ | Software Engineer Intern, Fullstack | Toronto, Canada | [Apply](https://go.vansh.nyc/Qq?s=y) | Sep 11, 2026 |
 | Amazon | Machine Learning Systems Software Development Engineer Intern, Annapurna Labs | Toronto, Canada | [Apply](https://go.vansh.nyc/MP?s=y) | Sep 11, 2026 |
-| Rocket Lab USA | Electrical Engineer Intern - Space Systems Division | Toronto, ON, Canada | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003?utm_source=Simplify&ref=Simplify) | Sep 10, 2026 |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls | Vancouver, BC, Canada | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b/application?embed=true&utm_source=Simplify&ref=Simplify) | Sep 9, 2026 |
 | Intel | AI and Compiler Engineering Graduate Intern | Remote, Canada | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-Canada/AI-and-Compiler-Engineering-Graduate-Intern_JR0286850) | Sep 9, 2026 |
-| Hexagon AB | Positioning Services Intern | Calgary, AB, Canada | [Apply](https://careers-hexagonpositioning.icims.com/jobs/3085/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Sep 4, 2026 |
 | Microsoft | Sales Operations: Winter Co-Op Internship Opportunities | Canada, Ontario, Toronto | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556986777?hl=en) | Sep 3, 2026 |
 | AMD | Diagnostics Design Engineering Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/91308?icims=1) | Sep 3, 2026 |
 | ↳ | Hardware Design Verification Engineer Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/91361?icims=1) | Sep 3, 2026 |
 | ↳ | 🔥 ASIC Verification Engineer Intern/Co-op | Ottawa, ON | [Apply](https://careers.amd.com/jobs/91207?icims=1) | Sep 3, 2026 |
-| Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Montreal, QC, Canada | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608?utm_source=Simplify&ref=Simplify) | Sep 1, 2026 |
-| AMD | Hardware Design Verification Engineer Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/90379?icims=1) | Sep 1, 2026 |
+| ↳ | Hardware Design Verification Engineer Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/90379?icims=1) | Sep 1, 2026 |
 | ↳ | Firmware Engineer Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/91320?icims=1) | Sep 1, 2026 |
 | ↳ | Firmware Engineer Intern/Co-op | Vancouver, BC | [Apply](https://careers.amd.com/jobs/90301?icims=1) | Sep 1, 2026 |
 | ↳ | Hardware Design Engineer Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/91360?icims=1) | Sep 1, 2026 |
@@ -388,13 +432,7 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | ↳ | Machine Learning/Artificial Intelligence Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/90383?icims=1) | Sep 1, 2026 |
 | ↳ | Graphics Software Engineer Intern/Co-op | Markham, ON | [Apply](https://careers.amd.com/jobs/91359?icims=1) | Sep 1, 2026 |
 | Stripe | Software Engineer Intern | Toronto, ON | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) | Sep 1, 2026 |
-| Elk Valley Resources | Geographic Information Systems Co-op | Calgary, AB, Canada | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply?utm_source=Simplify&ref=Simplify) | Aug 27, 2026 |
-| Alberta Investment Management Corporation | 🔥 Fixed Income Co-op | Calgary, AB, Canada | [Apply](https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Calgary/Co-op--Fixed-Income--May-2027-_JR100898?utm_source=Simplify&ref=Simplify) | Aug 27, 2026 |
 | Zip | Software Engineer Intern | Toronto, ON | [Apply](https://jobs.ashbyhq.com/zip/2bc7327b-1c06-418a-beeb-bec1dd70480e/) | Aug 25, 2026 |
-| Google | 🔥 Software Developer Intern | Montreal, QC, Canada; Toronto, ON, Canada; Waterloo, ON, Canada | [Apply](https://www.google.com/about/careers/applications/jobs/results/112518690523488966?utm_source=Simplify&ref=Simplify) | Aug 24, 2026 |
-| Royal Bank of Canada | Data Enablement Co-op - CFO - 8 Months | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO-Winter-Summer-Data-Enablement-Co-Op--8-Months-_R-0000185444?utm_source=Simplify&ref=Simplify) | Aug 24, 2026 |
-| Ontario Teachers' Pension Plan | Total Fund Risk Intern - Months | Toronto, ON, Canada | [Apply](https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Intern---Total-Risk-Fund--May-2027---12-months-_7212?utm_source=Simplify&ref=Simplify) | Aug 24, 2026 |
-| ↳ | Risk Intern - Models and Asset Liability | Toronto, ON, Canada | [Apply](https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Intern---Risk--Models-and-Asset-Liability--May-2027---12-months-_7196?utm_source=Simplify&ref=Simplify) | Aug 21, 2026 |
 | Epic Games | Machine Learning Research Intern | Montreal, Canada | [Apply](https://go.vansh.nyc/7w?s=y) | Aug 21, 2026 |
 | Goldman Sachs | Summer Analyst, Engineering | Toronto, ON | [Apply](https://higher.gs.com/roles/171567) | Aug 20, 2026 |
 | DRW | Software Developer Intern | Montréal | [Apply](https://go.vansh.nyc/5s?s=y) | Jul 31, 2026 |
@@ -408,9 +446,9 @@ Last updated: Dec 25, 2026, 3:18 AM UTC.
 | ↳ | Student Researcher, PhD, Winter-Summer 2027 | Montreal, QC, Canada | [Apply](https://www.google.com/about/careers/applications/jobs/results/75043041429070534-student-researcher-phd-wintersummer-2027?q=student+researcher&location=Canada) | — |
 | ↳ | Student Researcher, BS/MS, Winter-Summer 2027 | Montreal, QC, Canada | [Apply](https://www.google.com/about/careers/applications/jobs/results/104405499448828614-student-researcher-bsms-wintersummer-2027?q=student+researcher&location=Canada) | — |
 | ↳ | Student Researcher, BS/MS, Winter-Summer 2027 | Montreal, QC, Canada | [Apply](https://www.google.com/about/careers/applications/jobs/results/114416552819729094-student-researcher-bsms-wintersummer-2027?q=student+researcher&location=Canada) | — |
-| Goldman Sachs | Summer Analyst Intern - Americas - Engineering | Toronto, ON, Canada | [Apply](https://higher.gs.com/roles/171567?type=students&utm_source=Simplify&ref=Simplify) | — |
-| PSP Investments | AI Solutions Intern - External Manager Selection &amp; Monitoring | Montreal, QC, Canada | [Apply](https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Intern--AI-Solutions-for-External-Manager-Selection---Monitoring--May---August-2027-_R4933?utm_source=Simplify&ref=Simplify) | — |
-| Epic Games | Machine Learning Intern | Canada | [Apply](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004&utm_source=Simplify&ref=Simplify) | — |
-| ↳ | Machine Learning Intern - Special Projects - Epic Research Group | Montreal, QC, Canada | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004&utm_source=Simplify&ref=Simplify) | — |
+| Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | [Apply](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8&utm_source=Simplify&ref=Simplify) | — |
+| SOTI | Software Developer Intern | Mississauga, ON, Canada | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify) | — |
+| Georgian Partners Growth | Physical AI and Robotics Intern | Toronto, ON, Canada | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true&utm_source=Simplify&ref=Simplify) | — |
+| Analog Devices | Product Engineer Intern - Product Development | Ottawa, ON, Canada | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447?utm_source=Simplify&ref=Simplify) | — |
 
 Listings can close or change between refreshes. Check the application page for current details.
